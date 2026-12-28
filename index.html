@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Athira K V | Embedded Systems</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0E1033;--panel:#1A1D4B;--text:#EDEEFF;--soft:#B6B9E6;--coral:#FF7A6B;--mint:#5EEAD4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg) radial-gradient(60rem 40rem at 90% 0,#3B2A7A 0,transparent 70%) no-repeat;color:var(--text);font:400 16px/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.15}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+nav{position:sticky;top:10px;z-index:5}
+nav .wrap div{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;background:rgba(26,29,75,.94);border-radius:40px;padding:10px 18px}
+nav a{color:var(--text);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--mint)}
+a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;padding-block:80px}
+h1{font-size:clamp(2.8rem,9vw,5rem)}
+.role{font-size:1.25rem;color:var(--mint);margin:12px 0}
+.hero p{max-width:52ch}
+.btn{display:inline-block;margin:22px 10px 0 0;padding:12px 24px;border-radius:40px;text-decoration:none;font-weight:700;background:var(--coral);color:var(--bg)}
+.btn.alt{background:none;color:var(--text);border:2px solid var(--mint)}
+.avatar{width:min(260px,70vw);aspect-ratio:1;justify-self:center;border-radius:50%;display:grid;place-items:center;font:700 5rem "Space Grotesk",sans-serif;color:var(--bg);background:linear-gradient(135deg,var(--coral),var(--mint))}
+section{padding-block:44px}
+h2{font-size:2rem;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--panel);border-radius:18px;padding:24px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{color:var(--soft)}
+.card .tag{color:var(--mint);font-size:.88rem;margin-top:12px}
+.row{display:grid;grid-template-columns:180px 1fr;gap:8px 24px;padding:18px 0;border-top:1px solid #353875}
+.row>span{color:var(--coral);font-weight:700}
+.row p{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.chips li{background:var(--panel);border-radius:10px;padding:7px 16px}
+footer{margin-top:40px;padding:56px 0;background:var(--panel);text-align:center}
+footer a{color:var(--mint);overflow-wrap:anywhere}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-block:48px}.avatar{order:-1;font-size:3.5rem;width:180px}.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap"><div>
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<header class="wrap hero">
+<div>
+<h1>Athira K V</h1>
+<p class="role">Embedded Systems Intern</p>
+<p>M.Sc. Electronics First Rank holder, working with microcontrollers, sensors and IoT.</p>
+<a class="btn" href="#projects">View projects</a><a class="btn alt" href="#contact">Contact me</a>
+</div>
+<div class="avatar" aria-hidden="true">AK</div>
+</header>
+
+<main class="wrap">
+<section id="about">
+<h2>About me</h2>
+<p>I am an Electronics postgraduate with hands-on experience in embedded systems and microcontroller programming. I am familiar with Arduino Uno, ESP32, STM32 and Raspberry Pi, along with Embedded C and sensor interfacing. I want to keep developing my skills in embedded systems, firmware development and IoT applications.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<article class="card"><h3>Smart air pollution monitoring</h3><p>Three-level air quality monitoring with visual alerts and a mobile app.</p><p class="tag">ESP32, MQ135, MIT App Inventor, Arduino IDE</p></article>
+<article class="card"><h3>Smart security monitoring</h3><p>Vision-based person detection and security monitoring.</p><p class="tag">Raspberry Pi, Python, OpenCV, USB camera</p></article>
+<article class="card"><h3>Warehouse monitoring</h3><p>Multi-sensor temperature and motion monitoring with safety alerts.</p><p class="tag">Arduino Uno, DHT11, IR, PIR, LCD</p></article>
+<article class="card"><h3>Smart environment monitoring</h3><p>ESP32-based circuit design for multiparameter environmental monitoring.</p><p class="tag">ESP32, MQ135, DHT11, IR, LDR, KiCad</p></article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul class="chips"><li>C</li><li>Embedded C</li><li>Python (basics)</li><li>Arduino</li><li>ESP32</li><li>STM32</li><li>Raspberry Pi</li><li>UART</li><li>SPI</li><li>I2C</li><li>Sensor interfacing</li><li>Firmware development</li><li>PCB design</li><li>KiCad</li><li>Tinkercad</li><li>MATLAB/Simulink</li><li>MIT App Inventor</li></ul>
+</section>
+
+<section id="journey">
+<h2>Journey</h2>
+<div class="row"><span>Sep 2026 to now</span><div><h3>Intern, Inker Robotic Solutions Pvt Ltd</h3><p>Hands-on training with Arduino boards, ESP32, Arduino Alvik and Raspberry Pi. Embedded programming, hardware interfacing and debugging.</p></div></div>
+<div class="row"><span>2024 to 2026</span><div><h3>M.Sc. Electronics</h3><p>ACKHM ICA College, Thozhiyur (University of Calicut). CGPA 3.99/5.00</p></div></div>
+<div class="row"><span>2021 to 2024</span><div><h3>B.Sc. Physics</h3><p>Vimala College (Autonomous), Thrissur</p></div></div>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2>Let’s connect</h2>
+<p><a href="mailto:athira.kv2606@gmail.com">athira.kv2606@gmail.com</a></p>
+<p><a href="https://www.linkedin.com/in/athira-kv2026">LinkedIn</a></p>
+<p><a href="https://projecthub.arduino.cc/athirakv">Arduino Project Hub</a></p>
+</div></footer>
+</body>
+</html>
